@@ -1,0 +1,62 @@
+﻿@model Mission06_Smith_Ethan.Models.Movie
+
+<h2>Add a Movie</h2>
+
+<form asp-action="AddMovie" method="post">
+
+    <label>Title:</label>
+    <input asp-for="Title" required />
+    <br />
+
+    <label>Category:</label>
+    <input asp-for="Category" />
+    <br />
+
+    <label>Year:</label>
+    <input name="YearInput" />
+    <br />
+
+    <label>Director:</label>
+    <input name="DirectorInput" />
+    <br />
+
+    <label>Rating:</label>
+    <select asp-for="Rating">
+        <option value="">Select Rating</option>
+
+        <!-- MPAA -->
+        <option>G</option>
+        <option>PG</option>
+        <option>PG-13</option>
+        <option>R</option>
+        <option>NC-17</option>
+
+        <!-- Special -->
+        <option>NR</option>
+        <option>UR</option>
+
+        <!-- TV Ratings -->
+        <option>TV-Y</option>
+        <option>TV-Y7</option>
+        <option>TV-G</option>
+        <option>TV-PG</option>
+        <option>TV-14</option>
+        <option>TV-MA</option>
+    </select>
+    <br />
+
+    <label>Edited:</label>
+    <input type="checkbox" asp-for="Edited" />
+    <br />
+
+    <label>Lent:</label>
+    <input type="checkbox" asp-for="Lent" />
+    <br />
+
+    <label>Notes:</label>
+    <textarea asp-for="Notes"></textarea>
+    <br />
+
+    <button type="submit">Submit</button>
+
+</form>
